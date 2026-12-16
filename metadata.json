@@ -1,0 +1,6 @@
+{
+  "name": "CBSE Class 10 Maths Master (041)",
+  "description": "One-page master notes, formula vaults, interactive geometric visualizers, and board-style 5-MCQ drills for the 2027 CBSE Class 10 Mathematics (Code 041) examination.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

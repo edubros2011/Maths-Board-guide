@@ -1,0 +1,159 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Fraunces", Georgia, ui-serif, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  .dark body {
+    letter-spacing: 0.005em;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Vibrant Multi-Colour Background Palettes (Light & Dark) */
+.bg-palette-aurora {
+  background: linear-gradient(125deg, #2dd4bf 0%, #38bdf8 34%, #818cf8 68%, #f472b6 100%);
+}
+.dark .bg-palette-aurora {
+  background: linear-gradient(125deg, #046c72 0%, #1d39a3 38%, #6b1d9b 74%, #9d174d 100%);
+}
+
+.bg-palette-sandstone {
+  background: linear-gradient(125deg, #fbbf24 0%, #fb923c 36%, #f43f5e 72%, #c084fc 100%);
+}
+.dark .bg-palette-sandstone {
+  background: linear-gradient(125deg, #7c2d12 0%, #9f1239 48%, #581c87 100%);
+}
+
+.bg-palette-cobalt {
+  background: linear-gradient(125deg, #22d3ee 0%, #3b82f6 48%, #6366f1 100%);
+}
+.dark .bg-palette-cobalt {
+  background: linear-gradient(125deg, #0369a1 0%, #1e40af 52%, #312e81 100%);
+}
+
+.bg-palette-amethyst {
+  background: linear-gradient(125deg, #a855f7 0%, #ec4899 48%, #38bdf8 100%);
+}
+.dark .bg-palette-amethyst {
+  background: linear-gradient(125deg, #581c87 0%, #9d174d 50%, #1e3a8a 100%);
+}
+
+/* Mathematical Wallpaper Image Layers blended crisply onto vibrant colour canvases */
+.wallpaper-layer-pro {
+  background-image: url("/src/assets/images/math_wallpaper_light_pro_1796920227678.jpg");
+  background-size: cover;
+  background-position: center;
+  mix-blend-mode: multiply;
+  opacity: 0.78;
+  filter: contrast(1.25);
+}
+.dark .wallpaper-layer-pro {
+  background-image: url("/src/assets/images/math_wallpaper_dark_pro_1796920228742.jpg");
+  background-size: cover;
+  background-position: center;
+  mix-blend-mode: screen;
+  opacity: 0.92;
+  filter: contrast(1.12) saturate(1.25);
+}
+
+.wallpaper-layer-sacred {
+  background-image: url("/src/assets/images/wallpaper_math_light_1796919337415.jpg");
+  background-size: cover;
+  background-position: center;
+  mix-blend-mode: multiply;
+  opacity: 0.76;
+  filter: contrast(1.22);
+}
+.dark .wallpaper-layer-sacred {
+  background-image: url("/src/assets/images/wallpaper_math_dark_1796919339493.jpg");
+  background-size: cover;
+  background-position: center;
+  mix-blend-mode: screen;
+  opacity: 0.9;
+  filter: contrast(1.1) saturate(1.2);
+}
+
+/* Frosted Editorial Surfaces keeping vibrant geometry visible while guaranteeing high text legibility */
+.studio-surface {
+  background-color: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.dark .studio-surface {
+  background-color: rgba(9, 13, 28, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.studio-surface-elevated {
+  background-color: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.dark .studio-surface-elevated {
+  background-color: rgba(11, 16, 35, 0.86);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+/* Crisp KaTeX typography inside editorial study sheets */
+.katex-display {
+  margin: 1.15rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.9rem 1.15rem;
+  background-color: rgba(248, 250, 252, 0.88);
+  border: 1px solid rgba(203, 213, 225, 0.8);
+  border-radius: 0.625rem;
+}
+
+.dark .katex-display {
+  background-color: rgba(15, 23, 42, 0.78);
+  border-color: rgba(51, 65, 85, 0.8);
+  color: #f8fafc;
+}
+
+.katex {
+  font-size: 1.03em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  header, aside, nav, .no-print {
+    display: none !important;
+  }
+  main {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+}
